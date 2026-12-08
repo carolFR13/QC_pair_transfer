@@ -1,0 +1,6 @@
+# python virtual environment
+
+.venv
+
+# mac os system files
+.DS_Store
